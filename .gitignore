@@ -1,0 +1,14 @@
+# Ignore data files (too large for standard GitHub)
+*.csv
+*.xlsx
+*.parquet
+data/
+vector_store/
+vector_store_full/
+
+# Ignore Python caches & environment files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
